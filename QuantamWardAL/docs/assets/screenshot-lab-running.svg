@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480">
+  <rect width="920" height="480" rx="12" fill="#f4f6fb"/>
+  <rect x="24" y="20" width="872" height="36" rx="8" fill="#fff" stroke="#dde3ee"/>
+  <circle cx="44" cy="38" r="6" fill="#e8ecf4"/><circle cx="64" cy="38" r="6" fill="#e8ecf4"/><circle cx="84" cy="38" r="6" fill="#e8ecf4"/>
+  <text x="460" y="42" fill="#5a6b8a" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">localhost:8080</text>
+  <rect x="120" y="120" width="680" height="280" rx="12" fill="#fff" stroke="#dde3ee" filter="drop-shadow(0 8px 24px rgba(15,52,96,0.08))"/>
+  <text x="460" y="200" fill="#0f3460" font-family="system-ui,sans-serif" font-size="28" font-weight="700" text-anchor="middle">QuantamWard Assessment Lab</text>
+  <text x="460" y="248" fill="#0a7" font-family="system-ui,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Service is running.</text>
+  <text x="460" y="290" fill="#5a6b8a" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">Docker nginx stack serving the local status page.</text>
+  <text x="460" y="360" fill="#4dd0ff" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle" text-decoration="underline">github.com/QuantamWard/QuantamWardAL</text>
+  <text x="460" y="440" fill="#9aa8c4" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">Illustrative mockup after successful install.</text>
+</svg>

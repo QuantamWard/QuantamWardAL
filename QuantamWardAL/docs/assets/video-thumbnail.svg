@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="vbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#081122"/>
+      <stop offset="100%" style="stop-color:#0d1b35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#vbg)"/>
+  <circle cx="640" cy="360" r="88" fill="#4dd0ff" opacity="0.2"/>
+  <polygon points="610,300 610,420 730,360" fill="#4dd0ff"/>
+  <text x="640" y="520" fill="#e8edf7" font-family="system-ui,sans-serif" font-size="36" font-weight="800" text-anchor="middle">QuantamWard AL</text>
+  <text x="640" y="568" fill="#a6b3cb" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">Demo video (add your YouTube or Loom link in README)</text>
+  <text x="640" y="660" fill="#6b7c99" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle">Replace this asset with a real video thumbnail PNG/JPG after recording.</text>
+</svg>

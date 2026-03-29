@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Started | QuantamWard Assessment Lab</title>
+  <meta name="description" content="Install QuantamWard Assessment Lab with Docker. Official QuantamWard AL repository.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../wizard.css">
+  <script>
+    window.QW_LAB_BASE = "https://raw.githubusercontent.com/QuantamWard/QuantamWardAL/main";
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html" aria-label="QuantamWard AL docs home">
+        <span>QuantamWard AL</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../index.html">Docs</a>
+        <a class="active" href="index.html">Get started</a>
+        <a href="https://github.com/QuantamWard/QuantamWardAL" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-hero">
+      <div class="container prose">
+        <a class="back" href="../index.html">&larr; Documentation home</a>
+        <p class="kicker">QuantamWard Assessment Lab</p>
+        <h1 class="doc-title">Get started</h1>
+        <p class="doc-sub">
+          AI-assisted security assessment workflow: guided setup, Docker deployment, and hooks for your own agents.
+          Repository: <a href="https://github.com/QuantamWard/QuantamWardAL" target="_blank" rel="noopener">github.com/QuantamWard/QuantamWardAL</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <div class="container prose">
+        <h2>System requirements</h2>
+        <ul class="doc-list">
+          <li>Docker and Docker Compose (v2 plugin recommended)</li>
+          <li>Minimum 2 vCPU</li>
+          <li>Minimum 4 GB RAM</li>
+          <li>About 2 GB free disk space for base images</li>
+          <li>Outbound internet for pulling container images</li>
+        </ul>
+
+        <h2>Interactive setup wizard</h2>
+        <p>Choose options and copy a one-liner installer command.</p>
+
+        <div class="wizard-panel">
+          <div class="wizard-steps">
+            <span class="wizard-step-pill">1. Environment</span>
+            <span class="wizard-step-pill">2. LLM</span>
+            <span class="wizard-step-pill">3. Command</span>
+          </div>
+
+          <div class="wizard-panel-step" data-step="0">
+            <div class="wizard-body">
+              <label for="wiz-os">Target platform</label>
+              <select id="wiz-os" aria-label="Target platform">
+                <option value="linux-amd64">Linux (amd64)</option>
+                <option value="linux-arm64">Linux (arm64)</option>
+                <option value="macos">macOS (Docker Desktop)</option>
+                <option value="windows">Windows (Docker Desktop)</option>
+              </select>
+              <p class="note">On Linux, add your user to the <code>docker</code> group or use <code>sudo</code> where appropriate.</p>
+            </div>
+          </div>
+
+          <div class="wizard-panel-step" data-step="1" hidden>
+            <div class="wizard-body">
+              <label for="wiz-llm">Primary LLM backend (for future agent hooks)</label>
+              <select id="wiz-llm" aria-label="LLM provider">
+                <option value="openai">OpenAI API</option>
+                <option value="anthropic">Anthropic API</option>
+                <option value="ollama">Ollama (local)</option>
+              </select>
+              <p class="note">After install, edit <code>.env</code> and add API keys or local model settings.</p>
+              <p><strong>Hint:</strong> <span id="env-hint">OPENAI_API_KEY=your_key_here</span></p>
+            </div>
+          </div>
+
+          <div class="wizard-panel-step" data-step="2" hidden>
+            <div class="wizard-body">
+              <p>Run this in an empty project directory:</p>
+              <div class="code-block">
+                <button type="button" class="copy-btn" data-copy="cmd-generated" aria-label="Copy command">Copy</button>
+                <pre id="cmd-generated"></pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-actions">
+            <button type="button" class="btn btn-ghost" id="wiz-prev">Back</button>
+            <button type="button" class="btn btn-primary" id="wiz-next">Next</button>
+          </div>
+        </div>
+
+        <h2>Installation: installer script (recommended)</h2>
+        <div class="platform-tabs" role="tablist">
+          <button type="button" class="platform-tab active" data-platform="linux-amd64" role="tab">Linux / macOS</button>
+          <button type="button" class="platform-tab" data-platform="windows" role="tab">Windows</button>
+        </div>
+
+        <div class="platform-block active" data-platform="linux-amd64">
+          <div class="code-block">
+            <button type="button" class="copy-btn" data-copy="c1" aria-label="Copy">Copy</button>
+            <pre id="c1">mkdir -p qw-assessment-lab && cd qw-assessment-lab
+curl -fsSL "https://raw.githubusercontent.com/QuantamWard/QuantamWardAL/main/install.sh" -o install.sh
+chmod +x install.sh
+./install.sh</pre>
+          </div>
+        </div>
+        <div class="platform-block" data-platform="windows">
+          <p>PowerShell (Docker Desktop required). Then run the script with Git Bash or WSL:</p>
+          <div class="code-block">
+            <button type="button" class="copy-btn" data-copy="c3" aria-label="Copy">Copy</button>
+            <pre id="c3">mkdir qw-assessment-lab; cd qw-assessment-lab
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/QuantamWard/QuantamWardAL/main/install.sh" -OutFile install.sh</pre>
+          </div>
+          <p class="note"><code>bash install.sh</code></p>
+        </div>
+
+        <p class="note"><strong>After install:</strong> open <a href="http://localhost:8080/">http://localhost:8080/</a>.</p>
+
+        <h2>Installation: manual (clone)</h2>
+        <div class="code-block">
+          <button type="button" class="copy-btn" data-copy="c4" aria-label="Copy">Copy</button>
+          <pre id="c4">git clone https://github.com/QuantamWard/QuantamWardAL.git
+cd QuantamWardAL
+cp .env.example .env
+docker compose up -d</pre>
+        </div>
+
+        <h2>Next steps</h2>
+        <ul class="doc-list">
+          <li>Extend <code>docker-compose.yml</code> with workers and network policies.</li>
+          <li>Track releases and issues on <a href="https://github.com/QuantamWard/QuantamWardAL" target="_blank" rel="noopener">GitHub</a>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> QuantamWard. <a href="https://github.com/QuantamWard/QuantamWardAL">QuantamWardAL</a></p>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+  <script src="../wizard.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# QuantamWard Assessment Lab: minimal self-hosted stack (status UI + hooks for workers)
+services:
+  qw-lab-ui:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+    restart: unless-stopped

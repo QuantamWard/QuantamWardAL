@@ -1,0 +1,206 @@
+/* QuantamWard Assessment Lab: get-started page extras */
+
+.doc-hero {
+  padding: 48px 0 24px;
+}
+
+.doc-hero .back {
+  display: inline-block;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.doc-hero .back:hover {
+  color: var(--primary);
+}
+
+.doc-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin: 0 0 8px;
+}
+
+.doc-sub {
+  color: var(--muted);
+  max-width: 70ch;
+  margin: 0;
+}
+
+.doc-section {
+  padding: 24px 0 48px;
+}
+
+.doc-section h2 {
+  margin-top: 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.doc-section h3 {
+  margin-top: 1.5rem;
+}
+
+.doc-list {
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.doc-list li {
+  margin-bottom: 0.35rem;
+}
+
+.code-block {
+  position: relative;
+  background: #0a1428;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 48px 14px 16px;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #c8d4e8;
+}
+
+.code-block pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #132240;
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background: #1a2f52;
+}
+
+.copy-btn.copied {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.wizard-panel {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.wizard-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.wizard-step-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  background: #132240;
+  color: var(--muted);
+  border: 1px solid transparent;
+}
+
+.wizard-step-pill.active {
+  color: #082031;
+  background: var(--primary);
+}
+
+.wizard-step-pill.done {
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.wizard-body label {
+  display: block;
+  font-weight: 600;
+  margin: 12px 0 6px;
+  color: var(--text);
+}
+
+.wizard-body select,
+.wizard-body input[type="text"] {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0a1428;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.wizard-actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  border-left: 3px solid var(--primary);
+  padding-left: 12px;
+  margin: 16px 0;
+}
+
+.platform-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.platform-tab {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.platform-tab.active {
+  background: #132240;
+  color: var(--text);
+  border-color: var(--primary);
+}
+
+.platform-block {
+  display: none;
+}
+
+.platform-block.active {
+  display: block;
+}
+
+.prose a {
+  color: var(--primary);
+}
+
+.prose a:hover {
+  text-decoration: underline;
+}
